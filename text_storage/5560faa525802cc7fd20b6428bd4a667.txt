@@ -60,7 +60,7 @@ Product Academy
 UK Apprenticeships
 Brazil Apprenticeships
 Back
-Programa de Aprendizagem WiseStart
+Programa de Aprendizagem WiseStart - Brazil
 Blogs
 In the news
 Search roles
@@ -70,11 +70,11 @@ Wise women code
 Search for jobs
 Looking to break into the world of tech? Our award winning WiseWomenCode program is an opportunity to be part of the next generation of women and non-binary tech stars.
 Duration
-3 days
+1- 3 days depending on location.
 Eligibility
-Women and non-binary individuals who are eager to kickstart their careers in the tech world.
+Women and non-binary individuals who are eager to kickstart their careers in the tech world. 1- 3 days depending on location.
 Location
-Tallinn, Budapest, London, Singapore, Sao Paulo
+Tallinn, Budapest, London, Singapore, Sao Paulo, Austin, Hyderabad
 Format
 Onsite
 Outcome
@@ -125,9 +125,9 @@ Confidence-building support aimed at helping participants explore possible next 
 India
 Hyderabad, India
 Applications Open:
-Autumn |
+TBA |
 Program Date:
-Early December
+TBA
 Program:
 WiseWomenCode: Hyderabad
 Ready to supercharge your tech career? Join us for a 1-day immersive program at our Hyderabad office! Get an inside look at Wise, dive into hands-on engineering workshops, and learn exactly how to ace our technical interviews. You’ll have the chance to network directly with Wisers and build the confidence to apply for our intern and graduate roles.
@@ -135,9 +135,9 @@ Ready to supercharge your tech career? Join us for a 1-day immersive program at 
 Singapore
 Singapore
 Applications Open:
-Autumn |
+February |
 Program Date:
-Early December
+May
 Program:
 WiseWomenCode: Singapore
 Step into fintech at our Singapore office for an exclusive 1-day WiseWomenCode event! Experience interactive engineering sessions, gain top tips on navigating our technical interview process, and connect with Wisers across our teams. The program is the most suitable if you are interested in engineering or analytics. This day is designed to give you the skills and confidence to kickstart your career through our intern and graduate opportunities.
@@ -145,9 +145,9 @@ Step into fintech at our Singapore office for an exclusive 1-day WiseWomenCode e
 United States
 Austin, USA
 Applications Open:
-Late Autumn |
+Summer |
 Program Date:
-Early January
+September
 Program:
 WiseWomenCode: Austin
 Kick off the new year with us at our Austin office! Our 1-day WiseWomenCode program brings you an introduction to life at Wise, practical engineering workshops, and actionable advice to help you ace our technical interviews. Network with our local Wisers and take the first step toward applying for our upcoming intern and graduate roles.
@@ -194,9 +194,9 @@ Take your tech journey further at our London office during this 3-day immersive 
 👉 Register your interest
 Hyderabad, India
 Applications Open:
-Autumn |
+TBA |
 Program Date:
-Early December
+TBA
 Program:
 WiseWomenCode: Hyderabad
 Ready to supercharge your tech career? Join us for a 1-day immersive program at our Hyderabad office! Get an inside look at Wise, dive into hands-on engineering workshops, and learn exactly how to ace our technical interviews. You’ll have the chance to network directly with Wisers and build the confidence to apply for our intern and graduate roles.
@@ -214,66 +214,60 @@ Video/Written Prompts:
 Share your motivation for the program, what you hope to learn, and why you're excited about a career in tech.
 Technical Task
 : A quick assessment to help us understand your foundational tech skills.
-Save the date
-Dates for WiseWomenCode 2027 sessions are announced in autumn 2026.
-Stay tuned for updates on LinkedIn and Instagram of our next openings!
-If you have any questions or need more information, feel free to reach out to
-wisestart@wise.com
-.
 Sign up your interest
 List #1
 Latest jobs
-Workplace Advisor (Experience)
+High Volume Business Support Specialist
 Salary
-9900 - 15000 BRL Monthly
+7250 - 8550 BRL Monthly
 Location
 São Paulo
 Job Family Group
-Workplace
+Customer Support - General
 Locations
 São Paulo
 Description
-Wise is moving at lightning speed, and our office is a vital hub for our culture and mission. We’re not looking for a traditional "facilities coordinator" who sits behind a desk and merely reacts to t
+Responsibilities  Case Ownership & ResolutionTake full cradle-to-grave ownership of customer enquiries and issues by default. You are the customer’s single point of contact until the issue is resolved
 Reference
-1be90f4d-21cb-4b2b-9649-c0c5fde047ad
+b19b6508-7230-4d71-9e5f-486a80a56e3e
 Expiry Date
 01/01/0001
 Read more
 Shortlist
 Read more
 Shortlist
-Senior Presales Consultant - Online Platforms
+Regional Risk Lead - EMEA - maternity cover
 Salary
-220000 - 280000 USD Annual
+83000 - 110000 GBP Annual
 Location
-Austin
+London
 Job Family Group
-Presales
+Verification
 Locations
-Austin
+London
 Description
-We are looking for a Senior Presales Consultant to join our team in Austin and help win sales opportunities by solving our partner’s most complex problems. You’ll contribute to Wise Platform’s growth
+The Regional Risk Lead for EMEA serves as a senior leader within the Partner Risk Management team as part of Wise Platform, with responsibility for Partner Risk Assessment and Monitoring. This role is
 Reference
-e06f4a9c-3d11-4358-a7ce-ee3bbcac1925
+b080bb8d-5f8b-48c6-89a5-7fd4c8bdc2e9
 Expiry Date
 01/01/0001
 Read more
 Shortlist
 Read more
 Shortlist
-Presales Consultant - Online Platform
+Internal Audit Technology Lead - India
 Salary
-180000 - 220000 USD Annual
+6017000 - 8141000 INR Annual
 Location
-Austin
+Hyderabad
 Job Family Group
-Presales
+Internal Audit
 Locations
-Austin
+Hyderabad
 Description
-We are looking for a Presales Consultant to join our team in Austin and help win sales opportunities by solving our partner’s most complex problems. You’ll contribute to Wise Platform’s growth across
+A bit about the roleWise is looking for an Internal Audit Technology Lead - India to join our growing IA team in Hyderabad. The role will be responsible for leading Wise’s India Internal Audit functio
 Reference
-7b03b40a-9114-405a-80e7-07895324728c
+1a9b0b01-128d-4349-a325-f57bfd4886d1
 Expiry Date
 01/01/0001
 Read more
@@ -546,7 +540,7 @@ Legal
 People
 Wise women code
 Keyword: No Keyword
-Options: No options
+Options: 514
 Location: US
 City: Olympia
 GeoOptions: 339
