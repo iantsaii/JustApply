@@ -201,73 +201,60 @@ Program:
 WiseWomenCode: Hyderabad
 Ready to supercharge your tech career? Join us for a 1-day immersive program at our Hyderabad office! Get an inside look at Wise, dive into hands-on engineering workshops, and learn exactly how to ace our technical interviews. You’ll have the chance to network directly with Wisers and build the confidence to apply for our intern and graduate roles.
 👉 Register your interest
-Application Process
-1.
-Apply Online
-: Submit your CV (in English) alongside a cover letter answering these two questions:
-Are you available to join the WiseWomenCode program on the dates listed?
-What is your proudest achievement? (around 200 words)
-2.
-Complete the Assessment:
-If your background is a good fit, we’ll invite you to complete a short assessment. This includes:
-Video/Written Prompts:
-Share your motivation for the program, what you hope to learn, and why you're excited about a career in tech.
-Technical Task
-: A quick assessment to help us understand your foundational tech skills.
 Sign up your interest
 List #1
 Latest jobs
-High Volume Business Support Specialist
+SAR Quality assurance specialist
 Salary
-7250 - 8550 BRL Monthly
+34 - 40.75 USD Hourly
 Location
-São Paulo
+Austin
 Job Family Group
-Customer Support - General
+Quality
 Locations
-São Paulo
+Austin
 Description
-Responsibilities  Case Ownership & ResolutionTake full cradle-to-grave ownership of customer enquiries and issues by default. You are the customer’s single point of contact until the issue is resolved
+As a Quality Assurance Specialist with a focus on SAR Reporting at Wise, you are responsible for providing expert, objective assurance on the quality and effectiveness of our operational processes and
 Reference
-b19b6508-7230-4d71-9e5f-486a80a56e3e
+46b3cdee-18a1-4f36-a718-1d28af20af50
 Expiry Date
 01/01/0001
 Read more
 Shortlist
 Read more
 Shortlist
-Regional Risk Lead - EMEA - maternity cover
+Senior Communications (PR) Manager - Wise Platform, NorthAm
 Salary
-83000 - 110000 GBP Annual
+119000 - 149000 USD Annual
 Location
-London
+Austin
 Job Family Group
-Verification
+PR
 Locations
-London
+Austin
 Description
-The Regional Risk Lead for EMEA serves as a senior leader within the Partner Risk Management team as part of Wise Platform, with responsibility for Partner Risk Assessment and Monitoring. This role is
+Wise Platform allows banks and online platforms to offer their customers seamless, low-cost international payments powered by Wise's global infrastructure. We are seeking a strategic and execution-dri
 Reference
-b080bb8d-5f8b-48c6-89a5-7fd4c8bdc2e9
+e782230f-ee3c-4890-8827-085fb0f44285
 Expiry Date
 01/01/0001
 Read more
 Shortlist
 Read more
 Shortlist
-Internal Audit Technology Lead - India
+Senior Implementation Manager
 Salary
-6017000 - 8141000 INR Annual
+168000 - 217000 USD Annual
 Location
-Hyderabad
+Austin
 Job Family Group
-Internal Audit
+Implementation
 Locations
-Hyderabad
+Austin
 Description
-A bit about the roleWise is looking for an Internal Audit Technology Lead - India to join our growing IA team in Hyderabad. The role will be responsible for leading Wise’s India Internal Audit functio
+We are looking for a Senior Implementation Manager to join our team in Austin and play a crucial role in growing Wise Platform by delivering our highest impact partner integrations. You’ll be helping
 Reference
-1a9b0b01-128d-4349-a325-f57bfd4886d1
+57f86b78-0957-4c8a-bf9b-1d46196d2bbc
 Expiry Date
 01/01/0001
 Read more
@@ -277,6 +264,25 @@ Shortlist
 View all
 List #1
 Latest blogs
+Kristiina’s Journey from Operations to Global Large-Transfer Product Management
+Teaser
+People profile
+Content Type
+Blog
+Publish date
+12/03/2026
+Summary
+"I’ve always wanted to work somewhere where the actual mission and product are something I genuinely care about - and this is what Wise is for me. It’s ever evolving and often feels like we
+Teaser
+From starting in Operations to owning global large-transfer products from Tallinn, my journey shows what cross-functional growth at Wise looks like in practice. Read how my team rebuilds once-in-a-lifetime money movements for customers worldwide and what keeps me motivated after 8+ years.
+Read more
+by
+Sapphire Birmingham
+by
+Sapphire Birmingham
+Life at Wise
+Our work
+Product
 Summer internships 2026: Hear directly from our interns
 Teaser
 People profile
@@ -458,27 +464,6 @@ Life at Wise
 ESG
 Our work
 London
-Moving Upstream: How Wise is eliminating customer friction at the source
-Teaser
-People profile
-Content Type
-Blog
-Publish date
-07/28/2026
-Summary
-“The best quality check is the one that never has to happen because we've already designed the problem out of existence.”Sreevishnu Sachidananda (He/Him)
-Head of Quality CS & Payment Op
-Teaser
-Sreevishnu Sachidananda, Head of Quality Customer Support & Payment Operations, breaks down how his team leverages automation and AI to move from manual checklists to data-driven, full-coverage assessments across four global locations.
-Read more
-by
-Verona Hasani
-by
-Verona Hasani
-Life at Wise
-Customer Support
-Payment Operations
-London
 View all
 Join us
 For everyone, everywhere. We’re people building money without borders.
@@ -542,5 +527,5 @@ Wise women code
 Keyword: No Keyword
 Options: 514
 Location: US
-City: Olympia
+City: Boydton
 GeoOptions: 339
