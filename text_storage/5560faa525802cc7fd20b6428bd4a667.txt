@@ -108,7 +108,6 @@ SHADOWING
 Spend a full day shadowing a seasoned engineer and gain a firsthand experience of their daily work. Learn about the practical aspects of the tech world and get a glimpse into the exciting projects taking place within our organisation.
 So, what are we focused on?
 You should apply if you fit any of these descriptions:
-You should apply if you fit any of these descriptions:
 You’re just starting your career in technology with some foundational coding skills and tech knowledge and eager to build your foundational skills in either engineering or analytics (analytics paths available in Tallinn, Budapest, Singapore and London).
 You’re a 1st or 2nd year student looking to explore career options early in your university journey.
 You’re a career switcher making a move into tech from a different industry.
@@ -204,57 +203,57 @@ Ready to supercharge your tech career? Join us for a 1-day immersive program at 
 Sign up your interest
 List #1
 Latest jobs
-SAR Quality assurance specialist
+APAC Regional Information Security Officer
 Salary
-34 - 40.75 USD Hourly
+224,000 - 278,000 SGD per annum + RSUs
 Location
-Austin
+Singapore
 Job Family Group
-Quality
+Security
 Locations
-Austin
+Singapore
 Description
-As a Quality Assurance Specialist with a focus on SAR Reporting at Wise, you are responsible for providing expert, objective assurance on the quality and effectiveness of our operational processes and
+Salary Range: 224,000 - 278,000 SGD per annum + RSUs As Wise becomes ever more integrated into financial systems around the globe, we are subject to ever increasing scrutiny from regulators, partners
 Reference
-46b3cdee-18a1-4f36-a718-1d28af20af50
+48cb045f-cd47-46e7-8a19-c87c66ec4ec0
 Expiry Date
 01/01/0001
 Read more
 Shortlist
 Read more
 Shortlist
-Senior Communications (PR) Manager - Wise Platform, NorthAm
+FinCrime Investigator - AML Investigations
 Salary
-119000 - 149000 USD Annual
+8300 - 11000 BRL Monthly
 Location
-Austin
+São Paulo
 Job Family Group
-PR
+Customer Compliance
 Locations
-Austin
+São Paulo
 Description
-Wise Platform allows banks and online platforms to offer their customers seamless, low-cost international payments powered by Wise's global infrastructure. We are seeking a strategic and execution-dri
+As a FinCrime Operations Investigator, you will play a critical role in safeguarding Wise and its customers from financial crime. You will be responsible for investigating and analyzing customer accou
 Reference
-e782230f-ee3c-4890-8827-085fb0f44285
+a7d911c2-ba79-4764-9f3f-9259c63057b4
 Expiry Date
 01/01/0001
 Read more
 Shortlist
 Read more
 Shortlist
-Senior Implementation Manager
+Senior Data Analyst - CRM Analytics
 Salary
-168000 - 217000 USD Annual
+60000 - 85000 GBP Annual
 Location
-Austin
+London
 Job Family Group
-Implementation
+Analytics - General
 Locations
-Austin
+London
 Description
-We are looking for a Senior Implementation Manager to join our team in Austin and play a crucial role in growing Wise Platform by delivering our highest impact partner integrations. You’ll be helping
+We are seeking an experienced data analyst to join our CRM Analytics team, supporting both Personal and Business customer segments. As a key member of the Marketing Analytics organisation, you will re
 Reference
-57f86b78-0957-4c8a-bf9b-1d46196d2bbc
+07ca3371-4a54-4563-a298-a18b7f72e0b3
 Expiry Date
 01/01/0001
 Read more
@@ -527,5 +526,5 @@ Wise women code
 Keyword: No Keyword
 Options: 514
 Location: US
-City: Boydton
+City: Des Moines
 GeoOptions: 339
