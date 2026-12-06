@@ -203,6 +203,25 @@ Ready to supercharge your tech career? Join us for a 1-day immersive program at 
 Sign up your interest
 List #1
 Latest jobs
+Sr Platform Engineer I - Cloud Foundation
+Salary
+87500 - 111000 GBP Annual
+Location
+London
+Job Family Group
+Engineering
+Locations
+London
+Description
+About the role The Cloud Foundations team is responsible for building and maintaining the services that help ensure Wise’s cloud infrastructure meets all the necessary requirements for a growing FinTe
+Reference
+ccd5b83f-57d6-4dcb-9d74-413de25b94db
+Expiry Date
+01/01/0001
+Read more
+Shortlist
+Read more
+Shortlist
 APAC Regional Information Security Officer
 Salary
 224,000 - 278,000 SGD per annum + RSUs
@@ -235,25 +254,6 @@ Description
 As a FinCrime Operations Investigator, you will play a critical role in safeguarding Wise and its customers from financial crime. You will be responsible for investigating and analyzing customer accou
 Reference
 a7d911c2-ba79-4764-9f3f-9259c63057b4
-Expiry Date
-01/01/0001
-Read more
-Shortlist
-Read more
-Shortlist
-Senior Data Analyst - CRM Analytics
-Salary
-60000 - 85000 GBP Annual
-Location
-London
-Job Family Group
-Analytics - General
-Locations
-London
-Description
-We are seeking an experienced data analyst to join our CRM Analytics team, supporting both Personal and Business customer segments. As a key member of the Marketing Analytics organisation, you will re
-Reference
-07ca3371-4a54-4563-a298-a18b7f72e0b3
 Expiry Date
 01/01/0001
 Read more
@@ -526,5 +526,5 @@ Wise women code
 Keyword: No Keyword
 Options: 514
 Location: US
-City: Des Moines
+City: Boydton
 GeoOptions: 339
