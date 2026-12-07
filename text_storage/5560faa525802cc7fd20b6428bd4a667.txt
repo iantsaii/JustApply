@@ -203,57 +203,57 @@ Ready to supercharge your tech career? Join us for a 1-day immersive program at 
 Sign up your interest
 List #1
 Latest jobs
-Sr Platform Engineer I - Cloud Foundation
+FinCrime Quality Senior Specialist
 Salary
-87500 - 111000 GBP Annual
+2950 - 3600 EUR Monthly
 Location
-London
+Tallinn
 Job Family Group
-Engineering
+Quality
 Locations
-London
+Tallinn
 Description
-About the role The Cloud Foundations team is responsible for building and maintaining the services that help ensure Wise’s cloud infrastructure meets all the necessary requirements for a growing FinTe
+We’re looking for a Compliance Quality Specialist to join our team in Tallinn, Estonia. This is an exciting opportunity to play a key role in strengthening our quality standards across Compliance Oper
 Reference
-ccd5b83f-57d6-4dcb-9d74-413de25b94db
+6642a410-bdf9-404f-bc8c-99464d16b116
 Expiry Date
 01/01/0001
 Read more
 Shortlist
 Read more
 Shortlist
-APAC Regional Information Security Officer
+FinCrime Quality Team Lead
 Salary
-224,000 - 278,000 SGD per annum + RSUs
+3450 - 4500 EUR Monthly
 Location
-Singapore
+Tallinn
 Job Family Group
-Security
+Quality
 Locations
-Singapore
+Tallinn
 Description
-Salary Range: 224,000 - 278,000 SGD per annum + RSUs As Wise becomes ever more integrated into financial systems around the globe, we are subject to ever increasing scrutiny from regulators, partners
+Are you an experienced quality professional with strong people leadership skills and a passion for building high-performing teams, driving accountability, and turning quality insights into meaningful
 Reference
-48cb045f-cd47-46e7-8a19-c87c66ec4ec0
+b4b892e3-b696-419c-9fa3-82c92c679cbe
 Expiry Date
 01/01/0001
 Read more
 Shortlist
 Read more
 Shortlist
-FinCrime Investigator - AML Investigations
+Customer Support Senior Team Lead
 Salary
-8300 - 11000 BRL Monthly
+1700000 - 2000000 INR Annual
 Location
-São Paulo
+Hyderabad
 Job Family Group
-Customer Compliance
+Customer Support - General
 Locations
-São Paulo
+Hyderabad
 Description
-As a FinCrime Operations Investigator, you will play a critical role in safeguarding Wise and its customers from financial crime. You will be responsible for investigating and analyzing customer accou
+Job purpose and responsibilitiesIn the Customer Support Senior Team Lead role we define the job purpose through 4 pillars that are connected to Wise values: 1. LEAD (It’s a revolution) where we look i
 Reference
-a7d911c2-ba79-4764-9f3f-9259c63057b4
+9dfa768f-432a-4e68-a5c7-3afc4d138389
 Expiry Date
 01/01/0001
 Read more
@@ -525,6 +525,6 @@ People
 Wise women code
 Keyword: No Keyword
 Options: 514
-Location: US
-City: Boydton
-GeoOptions: 339
+Location: SE
+City: Hägersten
+GeoOptions: 374
