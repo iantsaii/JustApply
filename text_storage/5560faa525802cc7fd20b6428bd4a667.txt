@@ -203,57 +203,58 @@ Ready to supercharge your tech career? Join us for a 1-day immersive program at 
 Sign up your interest
 List #1
 Latest jobs
-Accounting Operations - Master Data Lead
+Privacy Operations Specialist
 Salary
-3500 - 4200 EUR gross/monthly + RSUs
+2250 - 2716 EUR Monthly
 Location
 Tallinn
 Job Family Group
-Finance Specialists
+Legal Operations
 Locations
 Tallinn
 Description
-Join our FINANCE team and help drive a critical operational transformationThe Finance team plays a vital role in enabling the Wise mission. As we scale globally and evolve our financial infrastructure
+Open to internal applicants in Budapest & Tallinn
+Purpose of the RoleThe Privacy (DSAR) Administrator is responsible for ensuring Subject Access Requests (DSARs) and wider Privacy Operations work a
 Reference
-4a68a6c3-dab3-434e-95a5-81521cdcc10b
+dbd3d3b0-14b2-46aa-bcf2-6f78779c4758
 Expiry Date
 01/01/0001
 Read more
 Shortlist
 Read more
 Shortlist
-Accounting Operations - Master Data Senior Specialist
+Staff Analyst - Servicing
 Salary
-2800 - 3500 EUR gross/monthly + RSUs
+105000 - 150000 GBP Annual
 Location
-Tallinn
+London
 Job Family Group
-Finance Specialists
+Analytics - General
 Locations
-Tallinn
+London
 Description
-Join our FINANCE team and help drive a critical operational transformationThe Finance team plays a vital role in enabling the Wise mission. As we scale globally and evolve our financial infrastructure
+We’re looking for a Product Staff Analyst to join Servicing and start their journey helping the Servicing Platform team and partner with our Financial Crime and KYC Product teams to ensure we are maki
 Reference
-99e1be50-d9e4-4ef8-b8f4-ad9a282e8a43
+90242c0e-4e1e-4531-8b3f-e89687057779
 Expiry Date
 01/01/0001
 Read more
 Shortlist
 Read more
 Shortlist
-Servicing Training Specialist - KYC
+Staff Product Analyst – Product Growth
 Salary
-840000 INR Annual + RSU's
+105000 - 150000 GBP Annual
 Location
-Hyderabad
+London
 Job Family Group
-Verification
+Analytics - General
 Locations
-Hyderabad
+London
 Description
-The Servicing Training Specialist role facilitates key learning and development initiatives that support business objectives and fosters employee growth. They are responsible for conducting onboarding
+London About the RoleAt Wise, our Staff Analyst is one of our most senior individual contributor roles in Analytics.A Staff-level Analyst at Wise is a senior IC who defines and owns the analytical dir
 Reference
-acbfcdb7-6b0f-4567-8e2e-cc984f57d3cf
+f42333ea-95dd-47c0-908b-d3378b6f88ba
 Expiry Date
 01/01/0001
 Read more
@@ -526,5 +527,5 @@ Wise women code
 Keyword: No Keyword
 Options: 514
 Location: US
-City: Moses Lake
+City: Newark
 GeoOptions: 339
