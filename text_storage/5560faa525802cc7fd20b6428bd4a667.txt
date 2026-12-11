@@ -84,7 +84,7 @@ Winter and early spring, depending on location.
 Program overview
 WiseWomenCode is a unique experience launched by Wise. It’s designed to bridge the gender gap in technology by providing support, guidance and opportunities to women and non-binary individuals who are eager to kickstart their careers in the tech world.
 This 1-day or 3-day (depending on location) immersive experience is packed with valuable insights, hands-on workshops and networking opportunities, all aimed at boosting your confidence and helping you to explore different career paths within the fintech industry.
-In 2026/27, we will be hosting this program in Hyderabad, Singapore, Austin, Tallinn, Budapest and London.
+In 2026/27, we will be hosting this program in Hyderabad, Singapore, Austin, Tallinn, Budapest, São Paulo and London.
 Day 2
 SHADOWING
 Spend a full day shadowing a seasoned engineer and gain a firsthand experience of their daily work. Learn about the practical aspects of the tech world and get a glimpse into the exciting projects taking place within our organisation.
@@ -203,57 +203,57 @@ Ready to supercharge your tech career? Join us for a 1-day immersive program at 
 Sign up your interest
 List #1
 Latest jobs
-Senior Product Manager - Account Details
+Business Operations Associate Manager - Risk Assurance
 Salary
-93000 - 120000 GBP Annual
+9700 SGD Monthly
 Location
-London
+Singapore
 Job Family Group
-Product Management
+Operations - General
 Locations
-London
+Singapore
 Description
-‘Account Details’ helps personal and business customers receive money with ease. It sits within Wise's Receive product area, and the work makes it simple for customers to find their account details an
+Role & Job purposeThe Business Operations Associate Manager will support critical discovery, analysis, and improvement initiatives within the Customer Service (CS) domain. This role focuses on leverag
 Reference
-47777613-5a0a-4945-865b-7606c1f16972
+a638a734-2c85-48f9-bf1a-b8095cf33332
 Expiry Date
 01/01/0001
 Read more
 Shortlist
 Read more
 Shortlist
-Senior Software Developer - Wise Platform
+FP&A Analyst (Finance Business Partnering)
 Salary
-87500 - 111000 GBP Annual
+0
 Location
-London
+Hyderabad
 Job Family Group
-Engineering
+Finance Specialists
 Locations
-London
+Hyderabad
 Description
-Wise Platform helps banks, software companies, and large enterprises use Wise's infrastructure to offer their customers cross-border payment products through our API. We're a cross-functional team acr
+Due to the continued and rapid growth of Wise, we’re on the hunt for an ambitious, analytical FP&A professional to join our global Finance Business Partnering team in Hyderabad. You’ll be part of the
 Reference
-80612e98-6310-417a-bfe2-c58b6cafc0be
+46d00241-fbe5-45af-8722-7e1c52718edd
 Expiry Date
 01/01/0001
 Read more
 Shortlist
 Read more
 Shortlist
-Senior Presales Consultant - Online Platforms
+Global Compliance Monitoring & Testing Manager
 Salary
-220000 - 280000 USD Annual
+2906000 - 4545000 INR Annual
 Location
-Austin
+Hyderabad
 Job Family Group
-Presales
+Compliance
 Locations
-Austin
+Hyderabad
 Description
-We are looking for a Senior Presales Consultant to join our team in Austin and help win sales opportunities by solving our partner’s most complex problems. You’ll contribute to Wise Platform’s growth
+We’re looking for a Testing Manager to join our Compliance Monitoring and Testing team. You’ll independently assess whether controls work in practice and whether customers receive the outcomes our obl
 Reference
-e06f4a9c-3d11-4358-a7ce-ee3bbcac1925
+f802a792-3594-477a-aab0-e88d4a5f96e3
 Expiry Date
 01/01/0001
 Read more
@@ -524,5 +524,5 @@ Wise women code
 Keyword: No Keyword
 Options: 514
 Location: US
-City: Des Moines
+City: Moses Lake
 GeoOptions: 339
