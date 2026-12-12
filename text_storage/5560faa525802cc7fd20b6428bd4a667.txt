@@ -213,7 +213,7 @@ Operations - General
 Locations
 Singapore
 Description
-Role & Job purposeThe Business Operations Associate Manager will support critical discovery, analysis, and improvement initiatives within the Customer Service (CS) domain. This role focuses on leverag
+The Associate Manager, Risk & Controls (APAC Business Operations) will support discovery, analysis and delivery of improvements across Servicing Operations in meeting APAC regulatory requirements. The
 Reference
 a638a734-2c85-48f9-bf1a-b8095cf33332
 Expiry Date
@@ -524,5 +524,5 @@ Wise women code
 Keyword: No Keyword
 Options: 514
 Location: US
-City: Moses Lake
+City: Phoenix
 GeoOptions: 339
