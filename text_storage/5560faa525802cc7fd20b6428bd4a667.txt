@@ -203,57 +203,57 @@ Ready to supercharge your tech career? Join us for a 1-day immersive program at 
 Sign up your interest
 List #1
 Latest jobs
-FinCrime Investigator - AML Investigations
+Senior Business Development Manager, Nordics
 Salary
-900000 - 1000000 INR Annual + RSUs
+70000 - 105000 GBP Annual
 Location
-Hyderabad
+London
 Job Family Group
-Customer Compliance
+Business Development
 Locations
-Hyderabad
+London
 Description
-We’re looking for an AML Investigator to join our growing AML Investigation team in Hyderabad. This role is a unique opportunity to have an impact on Wise’s mission, grow as a specialist in anti-money
+We are seeking an experienced and entrepreneurial Senior Business Development Manager to join our Wise Platform team. In this role, you will take full commercial ownership of driving our growth with f
 Reference
-b48816c6-6b6e-4779-8d6a-127f850dc3af
+fb95b301-0917-4a81-92ef-7177fbf52db7
 Expiry Date
 01/01/0001
 Read more
 Shortlist
 Read more
 Shortlist
-Senior Solutions Engineer (IC3) - APAC
+Senior Brand Designer (Web)
 Salary
-12400 - 15417 SGD Monthly + RSUs
+72000 - 105000 GBP Annual
 Location
-Singapore
+London
+Job Family Group
+Product Design
+Locations
+London
+Description
+We're looking for a talented Senior Designer to craft world-class landing pages and pioneer our App Store design, driving top-of-funnel growth and sign-up metrics. Acting as the bridge between Design,
+Reference
+5c9e72cc-f0a8-45f8-a9d5-2ffbe7a93b39
+Expiry Date
+01/01/0001
+Read more
+Shortlist
+Read more
+Shortlist
+Backend Engineer - Account Capabilities Team
+Salary
+1,300,000 - 1,700,000 HUF/Month + RSUs
+Location
+Budapest
 Job Family Group
 Engineering
 Locations
-Singapore
+Budapest
 Description
-We’re looking for a Senior Solutions Engineer to join our team in Singapore.The Wise Platform team works with financial institutions and major tech companies at a global level to offer Wise products a
+What will you be working on?We're looking for engineers who are passionate about designing scalable platforms and love solving real-world problems with technology. If you're excited by the idea of bui
 Reference
-a7dca662-8c29-4383-a2c2-2afebd5c8b22
-Expiry Date
-01/01/0001
-Read more
-Shortlist
-Read more
-Shortlist
-Customer Support Specialist (PT)
-Salary
-6680 - 7700 BRL Monthly
-Location
-São Paulo
-Job Family Group
-Customer Support - General
-Locations
-São Paulo
-Description
-Role/Job purpose:A Specialist is a customer support expert who delivers with accuracy and ownership, resolving complex issues for all customers while adapting seamlessly to evolving processes and exp
-Reference
-cc28475e-dc52-498a-942d-961f8cd670bd
+0e48419d-535d-4291-824c-e3a62accf61a
 Expiry Date
 01/01/0001
 Read more
@@ -523,6 +523,6 @@ People
 Wise women code
 Keyword: No Keyword
 Options: 514
-Location: US
-City: Phoenix
-GeoOptions: 339
+Location: IE
+City: Dublin
+GeoOptions: 387
