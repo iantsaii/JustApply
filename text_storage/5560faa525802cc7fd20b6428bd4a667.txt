@@ -203,28 +203,9 @@ Ready to supercharge your tech career? Join us for a 1-day immersive program at 
 Sign up your interest
 List #1
 Latest jobs
-Global Head of Partnerships - B2B
+Assistant Manager - Finance Risk and Controls
 Salary
-105000 - 150000 GBP Annual
-Location
-London
-Job Family Group
-Marketing - General
-Locations
-London
-Description
-Wise Business helps companies pay suppliers, get paid and manage money across currencies. We’re looking for someone to build the global partner programme that helps more businesses find and use Wise t
-Reference
-5cdabfb9-78f5-4098-a414-94a46faaf736
-Expiry Date
-01/01/0001
-Read more
-Shortlist
-Read more
-Shortlist
-FP&A Analyst (Finance Business Partnering)
-Salary
-0
+19 - 21 INR LPA + RSUs
 Location
 Hyderabad
 Job Family Group
@@ -232,28 +213,47 @@ Finance Specialists
 Locations
 Hyderabad
 Description
-Due to the continued and rapid growth of Wise, we’re on the hunt for an ambitious, analytical FP&A professional to join our global Finance Business Partnering team in Hyderabad. You’ll be part of the
+At Wise, our mission is Money Without Borders: instant, convenient, transparent and eventually free. As we continue to grow and scale, we're looking for a Finance Risk & Controls - Assistant Manager t
 Reference
-46d00241-fbe5-45af-8722-7e1c52718edd
+cb175099-e841-43d0-a70d-540f8a9771a6
 Expiry Date
 01/01/0001
 Read more
 Shortlist
 Read more
 Shortlist
-FinCrime Operations Team Lead - PEP
+Business Operations Associate Manager
 Salary
-MYR 10,600 Monthly + RSUs
+SGD 9,700 - 12,800 Monthly + RSUs
 Location
-Kuala Lumpur
+Singapore
+Job Family Group
+Operations - General
+Locations
+Singapore
+Description
+The Business Operations Associate Manager will support critical discovery, analysis, and improvement initiatives in servicing operations. This role focuses on leveraging servicing operations insights
+Reference
+25780fbb-5fb8-4437-aa00-0548875f6d2a
+Expiry Date
+01/01/0001
+Read more
+Shortlist
+Read more
+Shortlist
+FinCrime Investigator - AML Investigations
+Salary
+8300 - 11000 BRL Monthly
+Location
+São Paulo
 Job Family Group
 Customer Compliance
 Locations
-Kuala Lumpur
+São Paulo
 Description
-Role & Job purposeAs a FinCrime Operations Team Lead PEP - Screening you will develop and oversee the daily operations of a team of FinCrime Operations Analysts or Specialists. Your primary purpose is
+As a FinCrime Operations Investigator, you will play a critical role in safeguarding Wise and its customers from financial crime. You will be responsible for investigating and analyzing customer accou
 Reference
-00b643f3-01ca-49ba-b2d4-3add77a15de1
+4b556b27-fc42-4d22-903b-c96c4503174f
 Expiry Date
 01/01/0001
 Read more
@@ -521,6 +521,6 @@ People
 Wise women code
 Keyword: No Keyword
 Options: 514
-Location: GB
-City: London
-GeoOptions: 343
+Location: IE
+City: Dublin
+GeoOptions: 387
