@@ -203,57 +203,57 @@ Ready to supercharge your tech career? Join us for a 1-day immersive program at 
 Sign up your interest
 List #1
 Latest jobs
-Assistant Manager - Finance Risk and Controls
+Global Compliance Assurance Planning & Enablement Senior Manager
 Salary
-19 - 21 INR LPA + RSUs
+4359000 - 6817000 INR Annual
 Location
 Hyderabad
 Job Family Group
-Finance Specialists
+Compliance
 Locations
 Hyderabad
 Description
-At Wise, our mission is Money Without Borders: instant, convenient, transparent and eventually free. As we continue to grow and scale, we're looking for a Finance Risk & Controls - Assistant Manager t
+Job Overview:We are looking for an experienced assurance leader to help shape and deliver Wise’s global Compliance Monitoring & Testing programme.Based in Hyderabad, you will lead the execution of CMT
 Reference
-cb175099-e841-43d0-a70d-540f8a9771a6
+92de131e-d2ee-4ae3-8437-e67eaf76a669
 Expiry Date
 01/01/0001
 Read more
 Shortlist
 Read more
 Shortlist
-Business Operations Associate Manager
+Regulatory Compliance Officer - Malaysia
 Salary
-SGD 9,700 - 12,800 Monthly + RSUs
+16,300 - 22,100 MYR Monthly + RSUs
 Location
-Singapore
+Kuala Lumpur
 Job Family Group
-Operations - General
+Compliance
 Locations
-Singapore
+Kuala Lumpur
 Description
-The Business Operations Associate Manager will support critical discovery, analysis, and improvement initiatives in servicing operations. This role focuses on leveraging servicing operations insights
+We’re looking for a Compliance Manager - Malaysia to lead our regulatory compliance function in Malaysia. Based in Kuala Lumpur, you will manage a local team of 2 compliance professionals and serve as
 Reference
-25780fbb-5fb8-4437-aa00-0548875f6d2a
+994d8550-1e87-4ad8-b3db-9d1e674f3edc
 Expiry Date
 01/01/0001
 Read more
 Shortlist
 Read more
 Shortlist
-FinCrime Investigator - AML Investigations
+APAC Regional Technical Compliance Lead
 Salary
-8300 - 11000 BRL Monthly
+224,000 - 278,000 SGD per annum + RSUs
 Location
-São Paulo
+Singapore
 Job Family Group
-Customer Compliance
+Engineering
 Locations
-São Paulo
+Singapore
 Description
-As a FinCrime Operations Investigator, you will play a critical role in safeguarding Wise and its customers from financial crime. You will be responsible for investigating and analyzing customer accou
+Salary Range: 224,000 - 278,000 SGD per annum + RSUsWise’s regional expansion relies on global technology, infrastructure and security capabilities along with market specific localisation of technolog
 Reference
-4b556b27-fc42-4d22-903b-c96c4503174f
+0f4a7a00-172a-4ee7-bc97-756a441ef17c
 Expiry Date
 01/01/0001
 Read more
@@ -521,6 +521,6 @@ People
 Wise women code
 Keyword: No Keyword
 Options: 514
-Location: IE
-City: Dublin
-GeoOptions: 387
+Location: US
+City: Phoenix
+GeoOptions: 339
