@@ -522,5 +522,5 @@ Wise women code
 Keyword: No Keyword
 Options: 514
 Location: US
-City: Olympia
+City: Moses Lake
 GeoOptions: 339
