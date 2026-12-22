@@ -203,57 +203,57 @@ Ready to supercharge your tech career? Join us for a 1-day immersive program at 
 Sign up your interest
 List #1
 Latest jobs
-FinCrime Operations Senior Lead - AML Investigations
+Treasury Operations Senior Team Lead
 Salary
-3320000 - 4550000 INR Annual
+4750 - 6150 EUR gross/monthly + RSUs
 Location
-Hyderabad
+Tallinn
 Job Family Group
-Customer Compliance
+Treasury
 Locations
-Hyderabad
+Tallinn
 Description
-As a Financial Crime Operations Senior Lead, you will be responsible for developing and managing a team of Financial Crime Operations Team Leads and Specialists for specific SME areas. Your key object
+We’re seeking a Treasury Operations Senior Team Lead to join our Treasury Team in Tallinn. This role presents a unique opportunity to contribute to Wise's mission within the Finance and Treasury Tribe
 Reference
-0a4d3530-a12d-4e3d-9e30-47f83cda1dee
+b899b11d-bf76-4457-bb43-3862bacb8292
 Expiry Date
 01/01/0001
 Read more
 Shortlist
 Read more
 Shortlist
-APAC Risk Assurance Associate Manager
+People Operations Specialist
 Salary
-From SGD 9,700 Monthly + RSUs
+860,000 INR Annual + RSUs
 Location
-Singapore
+Hyderabad
 Job Family Group
-Operations - General
+People Operations
 Locations
-Singapore
+Hyderabad
 Description
-The Associate Manager, Risk & Controls (APAC Business Operations) will support discovery, analysis and delivery of improvements across Servicing Operations in meeting APAC regulatory requirements. The
+About the RoleAt an exciting time of ambitious growth in our Hyderabad hub, our People Operations team plays a vital part in delivering a seamless, customer-focused experience across the entire employ
 Reference
-a638a734-2c85-48f9-bf1a-b8095cf33332
+3e5f30bc-01f0-498f-baa5-8a321a0c038c
 Expiry Date
 01/01/0001
 Read more
 Shortlist
 Read more
 Shortlist
-Customer Support Senior Team Lead
+Assistant Manager - Risk & Controls
 Salary
-14100 - 17600 BRL Monthly
+19 - 21 INR LPA + RSUs
 Location
-São Paulo
+Hyderabad
 Job Family Group
-Customer Support - General
+Finance Specialists
 Locations
-São Paulo
+Hyderabad
 Description
-In the Customer Support Senior Team Lead role we define the job purpose through 4 pillars that are connected to Wise values: LEAD (It’s a revolution) where we look into how to define the direction and
+At Wise, our mission is Money Without Borders: instant, convenient, transparent and eventually free. As we continue to grow and scale, we're looking for a Finance Risk & Controls - Assistant Manager t
 Reference
-09c8b4b6-0e7c-4655-819b-cf658d998cb4
+cb175099-e841-43d0-a70d-540f8a9771a6
 Expiry Date
 01/01/0001
 Read more
@@ -521,6 +521,6 @@ People
 Wise women code
 Keyword: No Keyword
 Options: 514
-Location: DE
-City: Schkeuditz
-GeoOptions: 377
+Location: US
+City: Boydton
+GeoOptions: 339
