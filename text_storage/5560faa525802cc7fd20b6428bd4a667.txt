@@ -203,47 +203,28 @@ Ready to supercharge your tech career? Join us for a 1-day immersive program at 
 Sign up your interest
 List #1
 Latest jobs
-Treasury Operations Senior Team Lead
+Group Design Lead - Spend
 Salary
-4750 - 6150 EUR gross/monthly + RSUs
+18415 - 24915 SGD Monthly
 Location
-Tallinn
+Singapore
 Job Family Group
-Treasury
+Design - General
 Locations
-Tallinn
+Singapore
 Description
-We’re seeking a Treasury Operations Senior Team Lead to join our Treasury Team in Tallinn. This role presents a unique opportunity to contribute to Wise's mission within the Finance and Treasury Tribe
+We’re looking for an exceptional design leader to join our Spend design team. You’ll be working with the cross-functional team that creates a best in class spending experience for users all over the w
 Reference
-b899b11d-bf76-4457-bb43-3862bacb8292
+c6fbd9b9-fc01-4283-ad5a-d0f7578a422d
 Expiry Date
 01/01/0001
 Read more
 Shortlist
 Read more
 Shortlist
-People Operations Specialist
+Senior FP&A Manager
 Salary
-860,000 INR Annual + RSUs
-Location
-Hyderabad
-Job Family Group
-People Operations
-Locations
-Hyderabad
-Description
-About the RoleAt an exciting time of ambitious growth in our Hyderabad hub, our People Operations team plays a vital part in delivering a seamless, customer-focused experience across the entire employ
-Reference
-3e5f30bc-01f0-498f-baa5-8a321a0c038c
-Expiry Date
-01/01/0001
-Read more
-Shortlist
-Read more
-Shortlist
-Assistant Manager - Risk & Controls
-Salary
-19 - 21 INR LPA + RSUs
+-
 Location
 Hyderabad
 Job Family Group
@@ -251,9 +232,28 @@ Finance Specialists
 Locations
 Hyderabad
 Description
-At Wise, our mission is Money Without Borders: instant, convenient, transparent and eventually free. As we continue to grow and scale, we're looking for a Finance Risk & Controls - Assistant Manager t
+We are looking for an experienced FP&A professional to join our global FP&A team in Hyderabad as Wise continues to grow. You will play a key role in scaling our Finance Business Partnering capabilitie
 Reference
-cb175099-e841-43d0-a70d-540f8a9771a6
+526fbcf3-ce71-4a4a-9b14-e0a5d05097a4
+Expiry Date
+01/01/0001
+Read more
+Shortlist
+Read more
+Shortlist
+Senior Product Manager - APAC Expansion
+Salary
+13300 - 18300 SGD Monthly
+Location
+Singapore
+Job Family Group
+Product Management
+Locations
+Singapore
+Description
+Wise has built a global high-tech layer for international money. Our mission: money without borders, accessible to everyone, with the lowest and most transparent fees. We want to build a delightful ev
+Reference
+51f50b87-fced-4f5a-97f6-bc34fcaf8195
 Expiry Date
 01/01/0001
 Read more
@@ -521,6 +521,6 @@ People
 Wise women code
 Keyword: No Keyword
 Options: 514
-Location: US
-City: Boydton
-GeoOptions: 339
+Location: GB
+City: London
+GeoOptions: 343
