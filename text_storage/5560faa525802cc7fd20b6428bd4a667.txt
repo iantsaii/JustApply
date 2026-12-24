@@ -203,57 +203,57 @@ Ready to supercharge your tech career? Join us for a 1-day immersive program at 
 Sign up your interest
 List #1
 Latest jobs
-Group Design Lead - Spend
+Head of Analytics - APAC AML & Risk
 Salary
-18415 - 24915 SGD Monthly
+INR
 Location
-Singapore
+Hyderabad
 Job Family Group
-Design - General
+Analytics - General
 Locations
-Singapore
+Hyderabad
 Description
-We’re looking for an exceptional design leader to join our Spend design team. You’ll be working with the cross-functional team that creates a best in class spending experience for users all over the w
+We’re looking for a Lead Analyst who is passionate about our mission of Money Without Borders to partner with our APAC AML product team to help drive data-driven and innovative growth decisions while
 Reference
-c6fbd9b9-fc01-4283-ad5a-d0f7578a422d
+3128521e-39d6-4d02-b95e-c5422f14ed47
 Expiry Date
 01/01/0001
 Read more
 Shortlist
 Read more
 Shortlist
-Senior FP&A Manager
+FinCrime Operations Team Lead - PEP
 Salary
--
+MYR 10,600 Monthly + RSUs
 Location
-Hyderabad
+Kuala Lumpur
 Job Family Group
-Finance Specialists
+Customer Compliance
 Locations
-Hyderabad
+Kuala Lumpur
 Description
-We are looking for an experienced FP&A professional to join our global FP&A team in Hyderabad as Wise continues to grow. You will play a key role in scaling our Finance Business Partnering capabilitie
+Role & Job purposeAs a FinCrime Operations Team Lead PEP - Screening you will develop and oversee the daily operations of a team of FinCrime Operations Analysts or Specialists. Your primary purpose is
 Reference
-526fbcf3-ce71-4a4a-9b14-e0a5d05097a4
+00b643f3-01ca-49ba-b2d4-3add77a15de1
 Expiry Date
 01/01/0001
 Read more
 Shortlist
 Read more
 Shortlist
-Senior Product Manager - APAC Expansion
+Treasury Operations Specialist
 Salary
-13300 - 18300 SGD Monthly
+Monthly SGD 6,000-7,000 + RSUs
 Location
 Singapore
 Job Family Group
-Product Management
+Treasury
 Locations
 Singapore
 Description
-Wise has built a global high-tech layer for international money. Our mission: money without borders, accessible to everyone, with the lowest and most transparent fees. We want to build a delightful ev
+We’re seeking a Treasury Operations Specialist to join our Treasury Team in Singapore. This role presents a unique opportunity to contribute to Wise's mission within the Finance and Treasury Tribe, im
 Reference
-51f50b87-fced-4f5a-97f6-bc34fcaf8195
+6813f391-9b05-412e-8e7a-3da1a2796fdf
 Expiry Date
 01/01/0001
 Read more
@@ -521,6 +521,6 @@ People
 Wise women code
 Keyword: No Keyword
 Options: 514
-Location: GB
-City: London
-GeoOptions: 343
+Location: US
+City: Olympia
+GeoOptions: 339
