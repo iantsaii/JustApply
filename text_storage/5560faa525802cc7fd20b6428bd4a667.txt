@@ -203,6 +203,25 @@ Ready to supercharge your tech career? Join us for a 1-day immersive program at 
 Sign up your interest
 List #1
 Latest jobs
+Channel Sales Manager - APAC
+Salary
+From SGD 170k (Base + RSUs) yearly
+Location
+Singapore
+Job Family Group
+Business Development
+Locations
+Singapore
+Description
+Channel Sales at Wise Platform is a high-growth function. As part of our strategy to scale globally, we are expanding the team with a dedicated manager based in Singapore to look at scaling the functi
+Reference
+c2c6d754-236a-4c35-889f-f92f067eb674
+Expiry Date
+01/01/0001
+Read more
+Shortlist
+Read more
+Shortlist
 Head of Analytics - APAC AML & Risk
 Salary
 INR
@@ -235,25 +254,6 @@ Description
 Role & Job purposeAs a FinCrime Operations Team Lead PEP - Screening you will develop and oversee the daily operations of a team of FinCrime Operations Analysts or Specialists. Your primary purpose is
 Reference
 00b643f3-01ca-49ba-b2d4-3add77a15de1
-Expiry Date
-01/01/0001
-Read more
-Shortlist
-Read more
-Shortlist
-Treasury Operations Specialist
-Salary
-Monthly SGD 6,000-7,000 + RSUs
-Location
-Singapore
-Job Family Group
-Treasury
-Locations
-Singapore
-Description
-We’re seeking a Treasury Operations Specialist to join our Treasury Team in Singapore. This role presents a unique opportunity to contribute to Wise's mission within the Finance and Treasury Tribe, im
-Reference
-6813f391-9b05-412e-8e7a-3da1a2796fdf
 Expiry Date
 01/01/0001
 Read more
@@ -522,5 +522,5 @@ Wise women code
 Keyword: No Keyword
 Options: 514
 Location: US
-City: Olympia
+City: San Antonio
 GeoOptions: 339
