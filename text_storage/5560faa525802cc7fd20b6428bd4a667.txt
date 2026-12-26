@@ -241,19 +241,19 @@ Read more
 Shortlist
 Read more
 Shortlist
-FinCrime Operations Team Lead - PEP
+Wise Platform Enterprise Specialist
 Salary
-MYR 10,600 Monthly + RSUs
+11000 - 15400 BRL Monthly
 Location
-Kuala Lumpur
+São Paulo
 Job Family Group
-Customer Compliance
+Customer Support - General
 Locations
-Kuala Lumpur
+São Paulo
 Description
-Role & Job purposeAs a FinCrime Operations Team Lead PEP - Screening you will develop and oversee the daily operations of a team of FinCrime Operations Analysts or Specialists. Your primary purpose is
+About the RoleAs an Enterprise Support Specialist for Wise Platform, your mission is to drive operational efficiency and scalability for our B2B partners (Embedded Solutions, Correspondent Services,
 Reference
-00b643f3-01ca-49ba-b2d4-3add77a15de1
+dd0368bf-a5f7-4886-b845-1cc8553e4024
 Expiry Date
 01/01/0001
 Read more
@@ -522,5 +522,5 @@ Wise women code
 Keyword: No Keyword
 Options: 514
 Location: US
-City: San Antonio
+City: Moses Lake
 GeoOptions: 339
