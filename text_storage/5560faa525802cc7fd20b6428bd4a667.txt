@@ -521,6 +521,6 @@ People
 Wise women code
 Keyword: No Keyword
 Options: 514
-Location: GB
-City: London
-GeoOptions: 343
+Location: IE
+City: Dublin
+GeoOptions: 387
