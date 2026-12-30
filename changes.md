@@ -1,50 +1,46 @@
 # Latest Scraper Results
 
-## 2026-12-29 10:23:59
+## 2026-12-30 10:15:19
 
 ### [https://wise.jobs/wise-women-code#:~:text=How%20to%20apply,wise.com.](https://wise.jobs/wise-women-code#:~:text=How%20to%20apply,wise.com.)
 
 **Line changes detected!**
 
 ```diff
-+ 00b643f3-01ca-49ba-b2d4-3add77a15de1
-- 11000 - 15400 BRL Monthly
-+ 2025 - 2325 EUR Monthly
-- 3128521e-39d6-4d02-b95e-c5422f14ed47
-+ 6813f391-9b05-412e-8e7a-3da1a2796fdf
-+ 9d860f85-2144-4589-9992-cef3a927dab4
-- About the RoleAs an Enterprise Support Specialist for Wise Platform, your mission is to drive operational efficiency and scalability for our B2B partners (Embedded Solutions, Correspondent Services,
-- Analytics - General
-- Business Development
-- Channel Sales Manager - APAC
-- Channel Sales at Wise Platform is a high-growth function. As part of our strategy to scale globally, we are expanding the team with a dedicated manager based in Singapore to look at scaling the functi
-- City: Dublin
-+ City: Newark
-+ Customer Compliance
-+ FinCrime Operations Team Lead - PEP
-- From SGD 170k (Base + RSUs) yearly
-+ GeoOptions: 339
-- GeoOptions: 387
-- Head of Analytics - APAC AML & Risk
-+ Here’s how you’ll be contributing to the Customer Support Social Media team:Expert problem solving: Take full ownership of complex customer cases across public and private social channels, using criti
-- Hyderabad x2
-- INR
-+ Kuala Lumpur x2
-- Location: IE
-+ Location: US
-+ MYR 10,600 Monthly + RSUs
-+ Monthly SGD 6,000-7,000 + RSUs
-+ Role & Job purposeAs a FinCrime Operations Team Lead PEP - Screening you will develop and oversee the daily operations of a team of FinCrime Operations Analysts or Specialists. Your primary purpose is
-+ Social Media Customer Support Specialist - Portuguese-speaking
-- São Paulo x2
-+ Tallinn x2
-+ Treasury
-+ Treasury Operations Specialist
-- We’re looking for a Lead Analyst who is passionate about our mission of Money Without Borders to partner with our APAC AML product team to help drive data-driven and innovative growth decisions while
-+ We’re seeking a Treasury Operations Specialist to join our Treasury Team in Singapore. This role presents a unique opportunity to contribute to Wise's mission within the Finance and Treasury Tribe, im
-- Wise Platform Enterprise Specialist
-- c2c6d754-236a-4c35-889f-f92f067eb674
-- dd0368bf-a5f7-4886-b845-1cc8553e4024
+- 00b643f3-01ca-49ba-b2d4-3add77a15de1
+- 2025 - 2325 EUR Monthly
++ 2906000 - 4545000 INR Annual x3
++ 2fa391fc-042b-496c-aae9-16a4c6adfa33
+- 6813f391-9b05-412e-8e7a-3da1a2796fdf
++ 81dd7614-205d-4c4a-908a-66d823806dcc
+- 9d860f85-2144-4589-9992-cef3a927dab4
++ City: London
+- City: Newark
++ Compliance x3
++ Compliance Manager - Issue Management & Oversight - APAC
++ Compliance Manager - Policy & Governance - APAC x2
+- Customer Compliance
+- Customer Support - General
+- FinCrime Operations Team Lead - PEP
+- GeoOptions: 339
++ GeoOptions: 343
+- Here’s how you’ll be contributing to the Customer Support Social Media team:Expert problem solving: Take full ownership of complex customer cases across public and private social channels, using criti
++ Hyderabad x6
+- Kuala Lumpur x2
++ Location: GB
+- Location: US
+- MYR 10,600 Monthly + RSUs
+- Monthly SGD 6,000-7,000 + RSUs
+- Role & Job purposeAs a FinCrime Operations Team Lead PEP - Screening you will develop and oversee the daily operations of a team of FinCrime Operations Analysts or Specialists. Your primary purpose is
+- Singapore x2
+- Social Media Customer Support Specialist - Portuguese-speaking
+- Tallinn x2
++ The Role :We are seeking a dynamic and experienced specialist to be a member of our new Compliance Oversight Hub in Hyderabad. You will have a unique opportunity to build the Centralised Audit Managem
++ The Role :We’re looking for a proactive, detail-oriented and accountable Regulatory Compliance Manager  to join our APAC team. This role will require you to monitor and identify emerging regulatory ch x2
+- Treasury
+- Treasury Operations Specialist
+- We’re seeking a Treasury Operations Specialist to join our Treasury Team in Singapore. This role presents a unique opportunity to contribute to Wise's mission within the Finance and Treasury Tribe, im
++ ee28061f-403c-4cb0-88f6-780977a07dd1
 ```
 
 ---

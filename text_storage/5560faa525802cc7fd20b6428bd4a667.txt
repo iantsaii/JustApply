@@ -203,57 +203,57 @@ Ready to supercharge your tech career? Join us for a 1-day immersive program at 
 Sign up your interest
 List #1
 Latest jobs
-Social Media Customer Support Specialist - Portuguese-speaking
+Compliance Manager - Policy & Governance - APAC
 Salary
-2025 - 2325 EUR Monthly
+2906000 - 4545000 INR Annual
 Location
-Tallinn
+Hyderabad
 Job Family Group
-Customer Support - General
+Compliance
 Locations
-Tallinn
+Hyderabad
 Description
-Here’s how you’ll be contributing to the Customer Support Social Media team:Expert problem solving: Take full ownership of complex customer cases across public and private social channels, using criti
+The Role :We’re looking for a proactive, detail-oriented and accountable Regulatory Compliance Manager  to join our APAC team. This role will require you to monitor and identify emerging regulatory ch
 Reference
-9d860f85-2144-4589-9992-cef3a927dab4
+ee28061f-403c-4cb0-88f6-780977a07dd1
 Expiry Date
 01/01/0001
 Read more
 Shortlist
 Read more
 Shortlist
-Treasury Operations Specialist
+Compliance Manager - Issue Management & Oversight - APAC
 Salary
-Monthly SGD 6,000-7,000 + RSUs
+2906000 - 4545000 INR Annual
 Location
-Singapore
+Hyderabad
 Job Family Group
-Treasury
+Compliance
 Locations
-Singapore
+Hyderabad
 Description
-We’re seeking a Treasury Operations Specialist to join our Treasury Team in Singapore. This role presents a unique opportunity to contribute to Wise's mission within the Finance and Treasury Tribe, im
+The Role :We are seeking a dynamic and experienced specialist to be a member of our new Compliance Oversight Hub in Hyderabad. You will have a unique opportunity to build the Centralised Audit Managem
 Reference
-6813f391-9b05-412e-8e7a-3da1a2796fdf
+81dd7614-205d-4c4a-908a-66d823806dcc
 Expiry Date
 01/01/0001
 Read more
 Shortlist
 Read more
 Shortlist
-FinCrime Operations Team Lead - PEP
+Compliance Manager - Policy & Governance - APAC
 Salary
-MYR 10,600 Monthly + RSUs
+2906000 - 4545000 INR Annual
 Location
-Kuala Lumpur
+Hyderabad
 Job Family Group
-Customer Compliance
+Compliance
 Locations
-Kuala Lumpur
+Hyderabad
 Description
-Role & Job purposeAs a FinCrime Operations Team Lead PEP - Screening you will develop and oversee the daily operations of a team of FinCrime Operations Analysts or Specialists. Your primary purpose is
+The Role :We’re looking for a proactive, detail-oriented and accountable Regulatory Compliance Manager  to join our APAC team. This role will require you to monitor and identify emerging regulatory ch
 Reference
-00b643f3-01ca-49ba-b2d4-3add77a15de1
+2fa391fc-042b-496c-aae9-16a4c6adfa33
 Expiry Date
 01/01/0001
 Read more
@@ -521,6 +521,6 @@ People
 Wise women code
 Keyword: No Keyword
 Options: 514
-Location: US
-City: Newark
-GeoOptions: 339
+Location: GB
+City: London
+GeoOptions: 343
