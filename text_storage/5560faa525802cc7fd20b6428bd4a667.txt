@@ -203,57 +203,57 @@ Ready to supercharge your tech career? Join us for a 1-day immersive program at 
 Sign up your interest
 List #1
 Latest jobs
-Compliance Manager - Policy & Governance - APAC
+Treasury Operations Specialist
 Salary
-2906000 - 4545000 INR Annual
+Monthly SGD 6,000-7,000 + RSUs
 Location
-Hyderabad
+Singapore
 Job Family Group
-Compliance
+Treasury
 Locations
-Hyderabad
+Singapore
 Description
-The Role :We’re looking for a proactive, detail-oriented and accountable Regulatory Compliance Manager  to join our APAC team. This role will require you to monitor and identify emerging regulatory ch
+We’re seeking a Treasury Operations Specialist to join our Treasury Team in Singapore. This role presents a unique opportunity to contribute to Wise's mission within the Finance and Treasury Tribe, im
 Reference
-ee28061f-403c-4cb0-88f6-780977a07dd1
+6813f391-9b05-412e-8e7a-3da1a2796fdf
 Expiry Date
 01/01/0001
 Read more
 Shortlist
 Read more
 Shortlist
-Compliance Manager - Issue Management & Oversight - APAC
+Business Operations Associate Manager
 Salary
-2906000 - 4545000 INR Annual
+SGD 9,700 - 12,800 Monthly + RSUs
 Location
-Hyderabad
+Singapore
 Job Family Group
-Compliance
+Operations - General
 Locations
-Hyderabad
+Singapore
 Description
-The Role :We are seeking a dynamic and experienced specialist to be a member of our new Compliance Oversight Hub in Hyderabad. You will have a unique opportunity to build the Centralised Audit Managem
+The Business Operations Associate Manager will support critical discovery, analysis, and improvement initiatives in servicing operations. This role focuses on leveraging servicing operations insights
 Reference
-81dd7614-205d-4c4a-908a-66d823806dcc
+25780fbb-5fb8-4437-aa00-0548875f6d2a
 Expiry Date
 01/01/0001
 Read more
 Shortlist
 Read more
 Shortlist
-Compliance Manager - Policy & Governance - APAC
+APAC Risk Assurance Associate Manager
 Salary
-2906000 - 4545000 INR Annual
+From SGD 9,700 Monthly + RSUs
 Location
-Hyderabad
+Singapore
 Job Family Group
-Compliance
+Operations - General
 Locations
-Hyderabad
+Singapore
 Description
-The Role :We’re looking for a proactive, detail-oriented and accountable Regulatory Compliance Manager  to join our APAC team. This role will require you to monitor and identify emerging regulatory ch
+The Associate Manager, Risk & Controls (APAC Business Operations) will support discovery, analysis and delivery of improvements across Servicing Operations in meeting APAC regulatory requirements. The
 Reference
-2fa391fc-042b-496c-aae9-16a4c6adfa33
+a638a734-2c85-48f9-bf1a-b8095cf33332
 Expiry Date
 01/01/0001
 Read more
@@ -521,6 +521,6 @@ People
 Wise women code
 Keyword: No Keyword
 Options: 514
-Location: GB
-City: London
-GeoOptions: 343
+Location: US
+City: Boydton
+GeoOptions: 339
