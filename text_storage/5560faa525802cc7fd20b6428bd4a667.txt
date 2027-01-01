@@ -203,6 +203,25 @@ Ready to supercharge your tech career? Join us for a 1-day immersive program at 
 Sign up your interest
 List #1
 Latest jobs
+Internal Audit Manager (Fincrime)
+Salary
+9900 - 13400 SGD Monthly
+Location
+Singapore
+Job Family Group
+Internal Audit
+Locations
+Singapore
+Description
+We are looking for an Internal Audit Manager (FinCrime) to join our specialist FinCrime team within Wise Internal Audit.  The FinCrime team has a global remit and works collaboratively with regional t
+Reference
+67d2b437-642b-4d29-8f1e-e842e974713b
+Expiry Date
+01/01/0001
+Read more
+Shortlist
+Read more
+Shortlist
 Treasury Operations Specialist
 Salary
 Monthly SGD 6,000-7,000 + RSUs
@@ -235,25 +254,6 @@ Description
 The Business Operations Associate Manager will support critical discovery, analysis, and improvement initiatives in servicing operations. This role focuses on leveraging servicing operations insights
 Reference
 25780fbb-5fb8-4437-aa00-0548875f6d2a
-Expiry Date
-01/01/0001
-Read more
-Shortlist
-Read more
-Shortlist
-APAC Risk Assurance Associate Manager
-Salary
-From SGD 9,700 Monthly + RSUs
-Location
-Singapore
-Job Family Group
-Operations - General
-Locations
-Singapore
-Description
-The Associate Manager, Risk & Controls (APAC Business Operations) will support discovery, analysis and delivery of improvements across Servicing Operations in meeting APAC regulatory requirements. The
-Reference
-a638a734-2c85-48f9-bf1a-b8095cf33332
 Expiry Date
 01/01/0001
 Read more
@@ -522,5 +522,5 @@ Wise women code
 Keyword: No Keyword
 Options: 514
 Location: US
-City: Boydton
+City: Olympia
 GeoOptions: 339
